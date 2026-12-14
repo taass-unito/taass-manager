@@ -48,3 +48,17 @@ repository corrente).
 - Il contratto pubblicato è una traduzione del modello interno: non esporre gli
   aggregati così come sono.
 - Un servizio che ne consuma un altro legge solo il contratto pubblicato, non il codice.
+
+## Agent skills
+
+### Issue tracker
+
+GitHub Issues: quelle di sistema in `taass-unito/taass-manager`, quelle di un solo bounded context nel repository del servizio. Vedi `docs/agents/issue-tracker.md`.
+
+### Triage labels
+
+Le cinque etichette predefinite. Vedi `docs/agents/triage-labels.md`.
+
+### Domain docs
+
+Multi-context: la mappa è `docs/context-map.md`, un `GLOSSARY.md` per servizio. Vedi `docs/agents/domain.md`.
